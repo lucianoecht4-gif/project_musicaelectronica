@@ -3,54 +3,87 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="../css/stylesheet.css">
-    <title>Portfolio - Luciano Echt</title>
+    <meta name="description" content="Portfolio de Luciano Echt, estudiante de Comunicación Digital en la Universidad de Palermo. Proyectos y trabajos de su formación universitaria.">
+    <link rel="stylesheet" href="../css/portfolio-final.css">
+    <title>Portfolio — Luciano Echt</title>
 </head>
-
-<body>
-
+<body class="portfolio-page">
+    <a class="portfolio-skip" href="#contenido">Saltar al contenido</a>
     <header class="portfolio-header">
         <h1>Mi Portfolio</h1>
-        <a href="../index.html">Volver a Eventos Electrónicos</a>
+        <nav aria-label="Navegación del portfolio">
+            <a href="#presentacion">Sobre mí</a>
+            <a href="#proyecto">Proyecto web</a>
+            <a href="#trabajos">Trabajos</a>
+        </nav>
     </header>
-
-    <main>
-
-        <section class="portfolio-presentacion">
-            <h2>Hola, soy Luciano Echt</h2>
-
-            <p>
-                Soy estudiante de Comunicación Digital en la
-                Universidad de Palermo.
-            </p>
-
-            <p>
-                En este portfolio comparto algunos trabajos
-                realizados durante mi formación universitaria,
-                relacionados con el diseño, la comunicación
-                y la creación de contenidos digitales.
-            </p>
+    <main id="contenido">
+        <section id="presentacion" class="portfolio-presentacion" aria-labelledby="titulo-presentacion">
+            <div class="portfolio-intro">
+                <p class="portfolio-eyebrow">Comunicación · Creatividad · Tecnología</p>
+                <h2 id="titulo-presentacion">Hola, soy Luciano Echt</h2>
+                <p>Estoy cursando el primer año de la Licenciatura en Comunicación Digital en la Universidad de Palermo. Comencé la carrera en agosto de 2026 y continúo con mis estudios.</p>
+                <p>Vengo del mundo del periodismo deportivo. Mi interés por la comunicación me llevó a explorar otras áreas y encontrar nuevas formas de comunicar e informar.</p>
+                <p>En este portfolio comparto trabajos realizados durante mi formación universitaria, vinculados con el diseño, la comunicación y la creación de contenidos digitales.</p>
+                <dl class="portfolio-datos">
+                    <div><dt>Carrera</dt><dd>Licenciatura en Comunicación Digital</dd></div>
+                    <div><dt>Universidad</dt><dd>Universidad de Palermo</dd></div>
+                    <div><dt>Año de cursada</dt><dd>Primer año · Desde agosto de 2026</dd></div>
+                </dl>
+            </div>
+            <figure class="portfolio-foto"><img class="portfolio-retrato" src="../img/luciano-echt.jpg" alt="Retrato de Luciano Echt" width="640" height="800" fetchpriority="high"></figure>
         </section>
-
-        <section class="section-principal">
-            <h2>Galería de Imágenes</h2>
-
-            <section class="galeria">
-                <img class="pic1" alt="Trabajo universitario 1" src="../img/img_1portfolio.jpg">
-                <img class="pic2" alt="Trabajo universitario 2" src="../img/img_2portfolio.jpg">
-                <img class="pic3" alt="Trabajo universitario 3" src="../img/img_3portfolio.jpg">
-                <img class="pic4" alt="Trabajo universitario 4" src="../img/img_4portfolio.jpg">
-                <img class="pic5" alt="Trabajo universitario 5" src="../img/img_5portfolio.jpg">
-                <img class="pic6" alt="Trabajo universitario 6" src="../img/img_6portfolio.jpg">
+        <section class="portfolio-intereses" aria-labelledby="titulo-intereses">
+            <h2 id="titulo-intereses">Intereses y proyección profesional</h2>
+            <p>Me atrajo el enfoque actual de Comunicación Digital y la posibilidad de combinar comunicación, creatividad y tecnología. Me interesa cómo evolucionan las redes sociales, la creación de contenido, las nuevas plataformas y el uso de la inteligencia artificial.</p>
+            <p>A futuro, me gustaría desarrollarme en redes sociales, creación de contenido digital y estrategias de comunicación, y trabajar con creadores de contenido e influencers.</p>
+            <p>Mi objetivo es seguir aprendiendo, incorporar nuevas herramientas y encontrar mi lugar en una industria que está en constante transformación.</p>
+        </section>
+        <section id="proyecto" class="portfolio-proyecto" aria-labelledby="titulo-proyecto">
+            <p class="portfolio-eyebrow">Producción Digital I · 2026</p>
+            <h2 id="titulo-proyecto">Eventos Electrónicos</h2>
+            <p>Sitio web para descubrir eventos de música electrónica y consultar información sobre eventos y DJs.</p>
+            <p>El proyecto reúne investigación de referencias, definición del MVP, wireframes y desarrollo de páginas con HTML y CSS.</p>
+            <dl class="portfolio-datos">
+                <div><dt>Desarrollo</dt><dd>HTML y CSS</dd></div>
+                <div><dt>Galería</dt><dd>CSS Grid</dd></div>
+                <div><dt>Publicación</dt><dd>GitHub Pages</dd></div>
+            </dl>
+            <div class="portfolio-enlaces">
+                <a href="../index.html">Ver sitio web</a>
+                <a href="https://github.com/lucianoecht4-gif/project_musicaelectronica">Ver repositorio en GitHub</a>
+            </div>
+        </section>
+        <section id="trabajos" class="section-principal" aria-labelledby="titulo-trabajos">
+            <h2 id="titulo-trabajos">Trabajos de la cursada</h2>
+            <p>Una selección de trabajos realizados durante mi formación universitaria.</p>
+            <section class="portfolio-trabajo" aria-labelledby="titulo-voltra">
+                <p class="portfolio-eyebrow">Introducción a la Investigación</p>
+                <h3 id="titulo-voltra">Voltra</h3>
+                <p>Caso de estudio sobre comunicación digital y ecommerce. El trabajo analiza cómo Voltra combina publicidad paga, contenido orgánico, la figura de su fundador y contenido generado por usuarios en su estrategia de comunicación.</p>
+                <figure class="portfolio-voltra">
+                    <img src="../img/img_1portfolio.jpg" alt="Caso de estudio de Voltra: contexto y eje de investigación sobre comunicación digital y ecommerce" loading="lazy">
+                    <figcaption>Presentación del caso y eje de investigación.</figcaption>
+                </figure>
+            </section>
+            <section class="portfolio-trabajo" aria-labelledby="titulo-piojos">
+                <p class="portfolio-eyebrow">Comunicación Digital 1</p>
+                <h3 id="titulo-piojos">El Barrio Piojoso — Los Piojos</h3>
+                <p>Proyecto de sitio interactivo sobre la historia, la música y la identidad visual de Los Piojos. Las imágenes reúnen pantallas y decisiones del proceso de diseño, vinculadas con el barrio, la calle y el rock argentino.</p>
+                <div class="galeria">
+                    <figure><img src="../img/img_2portfolio.jpg" alt="Pantalla de Inicio del proyecto Los Piojos" loading="lazy"><figcaption>Diseño de Inicio.</figcaption></figure>
+                    <figure><img src="../img/img_3portfolio.jpg" alt="Pantalla La Banda con historia, recitales e integrantes de Los Piojos" loading="lazy"><figcaption>Diseño de La Banda.</figcaption></figure>
+                    <figure><img src="../img/img_4portfolio.jpg" alt="Moodboard de Los Piojos con recitales, barrio, afiches y texturas" loading="lazy"><figcaption>Moodboard y referencias visuales.</figcaption></figure>
+                    <figure><img src="../img/img_5portfolio.jpg" alt="Presentación del contexto de Los Piojos y su relación con el rock argentino" loading="lazy"><figcaption>Contexto y concepto del proyecto.</figcaption></figure>
+                    <figure><img src="../img/img_6portfolio.jpg" alt="Identidad visual de Los Piojos: logotipo, paleta y tipografías" loading="lazy"><figcaption>Registro del proceso de identidad visual.</figcaption></figure>
+                </div>
             </section>
         </section>
-
     </main>
-
     <footer class="portfolio-footer">
         <p>Luciano Echt | Comunicación Digital | 2026</p>
-        <a href="../index.html">Ver proyecto web</a>
+        <a href="../index.html">Volver a Eventos Electrónicos</a>
     </footer>
-
 </body>
 </html>
+
